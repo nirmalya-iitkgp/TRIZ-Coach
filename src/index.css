@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+  --font-serif: Georgia, serif;
+
+  --color-bg: #E4E3E0;
+  --color-ink: #1e40af;
+  --color-paper: #FFFFFF;
+  --color-highlight: #F59E0B; /* Warm Amber */
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  /* Make sure inputs and selectors match the raw ink style */
+  input, select, textarea {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Custom technical classes to reinforce the blueprint look */
+.tech-border-heavy {
+  border: 2px solid var(--color-ink);
+}
+
+.tech-border-light {
+  border: 1px solid var(--color-ink);
+}
+
+.tech-border-dashed {
+  border: 1px dashed var(--color-ink);
+}
+
+/* Scrollbar styling matching the technical dashboard look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+  border-left: 1px solid var(--color-ink);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink);
+  border: 1px solid var(--color-bg);
+}

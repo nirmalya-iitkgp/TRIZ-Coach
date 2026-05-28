@@ -1,0 +1,6 @@
+{
+  "name": "TRIZ Coach",
+  "description": "A deterministic, highly structured AI guide designed to walk engineers and innovators through the Classical TRIZ problem-solving process.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
